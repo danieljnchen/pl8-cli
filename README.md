@@ -1,9 +1,9 @@
 # pl8-cli
 
-Agent-friendly command line for [PL8](https://github.com/dchenstealth/pl8-docs),
+Agent-friendly command line for [PL8](https://github.com/danieljnchen/pl8-docs),
 a lightweight issue tracker backed by DynamoDB. It invokes the
 `pl8-interface` Lambda from
-[pl8-services](https://github.com/dchenstealth/pl8-services) through the
+[pl8-services](https://github.com/danieljnchen/pl8-services) through the
 Lambda `Invoke` API, authenticated with your AWS credentials. PL8 has no UI;
 this is how people and agents use it.
 
@@ -23,7 +23,7 @@ pl8 --env dev space list
 ```
 
 To run an unreleased revision, point uvx at the repo:
-`uvx --from git+https://github.com/dchenstealth/pl8-cli pl8 ...`.
+`uvx --from git+https://github.com/danieljnchen/pl8-cli pl8 ...`.
 
 ### Configuration
 
@@ -68,9 +68,9 @@ Writes are never retried automatically, since a write that timed out may
 already have been applied. Reads are retried on transient errors.
 
 See pl8-interface's
-[contract](https://github.com/dchenstealth/pl8-services/blob/main/src/pl8-interface/README.md)
+[contract](https://github.com/danieljnchen/pl8-services/blob/main/src/pl8-interface/README.md)
 and pl8-base's
-[errors](https://github.com/dchenstealth/pl8-base/blob/main/src/pl8_base/errors.py)
+[errors](https://github.com/danieljnchen/pl8-base/blob/main/src/pl8_base/errors.py)
 for what each `DDB*` error means.
 
 ## Commands

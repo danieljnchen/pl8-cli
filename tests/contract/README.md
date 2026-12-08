@@ -2,7 +2,7 @@
 
 `operations.yaml` is a verbatim copy of pl8-interface's operation
 allow-list, from
-[pl8-services](https://github.com/dchenstealth/pl8-services) at:
+[pl8-services](https://github.com/danieljnchen/pl8-services) at:
 
 ```
 src/pl8-interface/src/pl8_interface/operations.yaml @ c1cdab2e66049d43507447f730c1d4136251360c

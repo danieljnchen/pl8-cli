@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
-    { name = "Daniel Chen", email = "dchenstealth@gmail.com" }
+    { name = "Daniel Chen", email = "danieljnchen@gmail.com" }
 ]
 requires-python = ">=3.11"
 keywords = ["issue-tracker", "cli", "agents", "aws", "lambda"]
@@ -37,9 +37,9 @@ pl8 = "pl8_cli.cli:main"
 pl8-cli = "pl8_cli.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/dchenstealth/pl8-cli"
-Repository = "https://github.com/dchenstealth/pl8-cli"
-Issues = "https://github.com/dchenstealth/pl8-cli/issues"
+Homepage = "https://github.com/danieljnchen/pl8-cli"
+Repository = "https://github.com/danieljnchen/pl8-cli"
+Issues = "https://github.com/danieljnchen/pl8-cli/issues"
 
 [dependency-groups]
 dev = [
